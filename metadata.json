@@ -1,0 +1,6 @@
+{
+  "name": "MF Studio",
+  "description": "Premium portfolio, custom order system, client portal, and admin dashboard for MF Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
